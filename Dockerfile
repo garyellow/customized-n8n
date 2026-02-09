@@ -16,5 +16,6 @@ RUN n8n --version && ffmpeg -version && yt-dlp --version
 
 LABEL org.opencontainers.image.title="n8n" \
       org.opencontainers.image.description="n8n with ffmpeg and yt-dlp" \
-      org.opencontainers.image.source="https://github.com/garyellow/n8n" \
-      maintainer="garyellow"
+      org.opencontainers.image.authors="garyellow" \
+      org.opencontainers.image.source="https://github.com/garyellow/customized-n8n" \
+      org.opencontainers.image.url="https://github.com/garyellow/customized-n8n"
